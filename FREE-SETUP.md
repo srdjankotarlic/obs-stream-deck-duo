@@ -274,7 +274,7 @@ Broadcast Desk connects only to the OBS address you enter (by default this compu
 
 ## 10. Licence
 
-One purchase = a personal licence to use Broadcast Desk on your own computers, for personal and commercial work. Please do not share or resell the files. The full text is in LICENSE.txt; third-party parts (resvg, ws, open-source fonts) are listed in THIRD_PARTY_NOTICES.txt. Broadcast Desk is an independent product and is not affiliated with the OBS Project or Elgato. Support: use the contact link on the page where you bought Broadcast Desk.
+This free download grants a personal licence to use Broadcast Desk on your own computers, for personal and commercial work. Please do not share or resell the files. The full text is in LICENSE.txt; third-party parts (resvg, ws, open-source fonts) are listed in THIRD_PARTY_NOTICES.txt. Broadcast Desk is an independent product and is not affiliated with the OBS Project or Elgato. Support: email kotagimna@gmail.com. No payment is required for this free edition.
 
 
 ## Free promotional edition
