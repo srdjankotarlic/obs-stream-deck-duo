@@ -1,89 +1,63 @@
-# OBS + Mac Control Bundle for Stream Deck
+# Broadcast Desk + Aurora Live for Stream Deck
 
-**Four plug-ins. Two workflows. US$8 once.**
+**Two OBS control plug-ins. Two visual styles. US$2 once.**
 
-Run your OBS show, then put the everyday Mac controls beside it. Choose a broadcast console, colorful glass, glazed porcelain or midnight-and-gold dials. All four plug-ins are included in one purchase.
+Put your OBS scenes, sound and output status under your fingers. Choose the backlit broadcast console or colorful glass keys. Your purchase includes both OBS editions, version **1.1.1**.
 
-**[Get all four for US$8 once](https://github.com/sponsors/srdjankotarlic/sponsorships?tier_id=691777)** · Early access · No subscription
+**[Buy the OBS pair for US$2 once](https://github.com/sponsors/srdjankotarlic/sponsorships?tier_id=691790)** · Early access · No subscription
 
-**Porcelain and Meridian are Mac-only.** They require macOS 13+ and Stream Deck app 6.6+. The OBS pair requires OBS Studio 28+ and Stream Deck app 6.5+. See the compatibility table before buying.
+This purchase includes Broadcast Desk and Aurora Live only. [Porcelain + Meridian for Mac are sold separately for US$3](https://github.com/srdjankotarlic/mac-stream-deck-duo).
 
-## Your Mac, in two different moods
+## Broadcast Desk
 
-### Porcelain · 1.0.0 · Mac-only
+Backlit buttons, red/green Program/Preview tally, live scene previews, VFD-style timers and LED audio meters.
 
-Warm linen and glazed tiles in cobalt, terracotta, sage and saffron. An ink ripple answers your press, steam rises over Keep Awake, and clocks and meters keep useful information visible.
+![Broadcast Desk artwork with example OBS scenes and states](images/broadcast-desk.png)
 
-![Porcelain artwork showing example Mac controls](images/porcelain.png)
-
-### Meridian · 1.0.0 · Mac-only
-
-Midnight lacquer, gold bezels and watch-style dials. Sweeping hands, live gauges and a lap of light around a pressed key give the same Mac controls a different character.
-
-![Meridian artwork showing example Mac controls](images/meridian.png)
-
-Both Mac editions have the **same 64 action types**, with **8 also supporting Stream Deck + dials**. Choose your preferred visual style or install both.
-
-- Arrange windows, switch desktops, open apps and launch Shortcuts.
-- Adjust sound and microphone levels, control Music or Spotify, and trigger sound cues.
-- Keep timers, a stopwatch, focus sessions and system gauges close.
-- Use configurable meeting shortcuts for supported apps. Available commands depend on the app, its version, shortcut configuration and focus.
-- Set animation to Full, Calm or Off. Risky actions use hold-to-confirm by default.
-
-Some controls require macOS Accessibility or Automation permission. Real permission-flow acceptance remains pending.
-
-## Your OBS show, in two different looks
-
-### Broadcast Desk · 1.1.1
-
-Backlit console keys, red/green Program/Preview tally, scene previews, VFD-style timers and LED audio meters.
-
-![Broadcast Desk artwork showing example OBS controls and states](images/broadcast-desk.png)
-
-### Aurora Live · 1.1.1
+## Aurora Live
 
 Colorful glass keys, aurora lighting, scene previews, gradient rings and round gauges.
 
-![Aurora Live artwork showing example OBS controls and states](images/aurora-live.png)
+![Aurora Live artwork with example OBS scenes and states](images/aurora-live.png)
 
-Both OBS editions have the **same 57 action types**, with **8 also supporting Stream Deck + dials**. Control scenes, transitions, output, sound, sources, media and show tools. Hold-to-stop controls help reduce accidental stream and recording stops. Replay and source-specific actions require the corresponding OBS configuration.
+Both products include the **same 57 OBS action types**, with **8 also available on Stream Deck + dials**. These artwork previews illustrate example states.
 
-**New in 1.1.1:** the settings panel uses the standard Stream Deck look. Key artwork, action IDs and saved settings stay the same.
+- See your next scene with previews and tally.
+- Keep streaming and recording status, timers and sound levels visible.
+- Control scenes, transitions, sources, media, replay and show tools.
+- Use hold-to-stop controls designed to reduce accidental stream and recording stops.
 
-All four product images illustrate example states. The two editions within each pair share their function set; the artwork gives you four visual styles, not four different sets of features.
+Replay and source-specific actions require the corresponding OBS features and sources to be configured. Dial features require Stream Deck +.
 
-## What US$8 includes
+**New in 1.1.1:** the settings panels use the standard Stream Deck look. Action IDs and saved settings stay the same; the keys retain each edition's visual style.
 
-| Plug-in | Version | Requirements |
-| --- | --- | --- |
-| Broadcast Desk | 1.1.1 | OBS Studio 28+, Stream Deck app 6.5+; targets macOS 12+ / Windows 10+ |
-| Aurora Live | 1.1.1 | OBS Studio 28+, Stream Deck app 6.5+; targets macOS 12+ / Windows 10+ |
-| Porcelain | 1.0.0 | **Mac-only:** macOS 13+, Stream Deck app 6.6+ |
-| Meridian | 1.0.0 | **Mac-only:** macOS 13+, Stream Deck app 6.6+ |
+## What US$2 includes
 
-The dial and touch-strip features require Stream Deck +. Keypad actions include Stream Deck XL layouts. Windows users can use only the OBS pair; Windows acceptance testing is pending.
+- Broadcast Desk **1.1.1** customer ZIP.
+- Aurora Live **1.1.1** customer ZIP.
+- Installers, user guides, licences and third-party notices.
+- SHA-256 checksums for both ZIPs.
 
-You receive four customer ZIPs with installers, user guides, licences and third-party notices, plus SHA-256 checksums. Source code is private.
+## Requirements and early access
+
+Requires **OBS Studio 28+** with its WebSocket server enabled and **Stream Deck app 6.5+**. Builds target macOS 12+ and Windows 10+. Keypad actions include XL layouts.
+
+Automated simulated OBS/Stream Deck tests passed 142/142 per edition. Physical-device, live OBS and Windows acceptance remain pending. Rehearse in a scratch setup before live production.
 
 ## Buy and download
 
-**[Buy all four plug-ins for US$8 once](https://github.com/sponsors/srdjankotarlic/sponsorships?tier_id=691777)**
+**[Get Broadcast Desk + Aurora Live for US$2 once](https://github.com/sponsors/srdjankotarlic/sponsorships?tier_id=691790)**
 
-1. Pay through GitHub Sponsors using a **personal GitHub account**.
-2. After payment verification, the seller **manually sends a read-only invitation** to the private download repository. Delivery can take time.
-3. Accept the invitation, open Releases, and download the ZIPs for the plug-ins you want.
-4. Extract each ZIP and open its `.streamDeckPlugin` installer. Follow the included guide.
+1. Pay using a **personal GitHub account**.
+2. After payment verification, the seller **manually sends a read-only invitation** to the OBS-only download repository. Delivery can take time.
+3. Accept the invitation, open Releases, download the ZIPs, and follow the included guide.
 
-[Already purchased? Open your downloads](https://github.com/protimer-downloads/obs-plugin-duo-downloads/releases/latest).
+[Already bought this OBS pair? Open downloads](https://github.com/protimer-downloads/obs-control-duo-downloads/releases/latest).
 
-The one-time purchase has no scheduled sales cutoff or recurring charge. Existing download access is preserved. Older OBS releases remain available in the private repository.
-
-## Early access and test status
-
-Automated tests use simulated OBS/Stream Deck hosts and mocked macOS tools. They do not replace physical-device or live-app testing. Installation/startup on the owner's Mac was recorded, but physical-device, real OBS, real macOS permission-flow and Windows acceptance remain pending. Rehearse in a scratch setup before a live show.
+This is a one-time payment with no subscription or scheduled sales cutoff. Mac productivity plug-ins are a separate purchase. Earlier bundle customers retain their original download access.
 
 ## Support
 
-For delivery or setup help, email kotagimna@gmail.com with the product name, your GitHub username, operating system and app versions. Never send passwords or payment details.
+Email kotagimna@gmail.com with the product name, GitHub username, operating system and app versions. Never send passwords or payment details.
 
-Independent products. Not affiliated with Apple, the OBS Project or Elgato / Corsair. Broadcast Desk and Aurora Live are compatible with OBS Studio; Porcelain and Meridian are compatible with macOS 13+ and the Stream Deck app 6.6+.
+Independent products compatible with OBS Studio and designed for Stream Deck. Not affiliated with the OBS Project or Elgato / Corsair.
