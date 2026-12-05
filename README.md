@@ -4,9 +4,9 @@
 
 **[Download Broadcast Desk 1.1.2 — Free](https://github.com/srdjankotarlic/obs-stream-deck-duo/releases/download/free-broadcast-desk-v1.1.2/Broadcast_Desk_Free_v1.1.2.zip)** · [Free setup guide](FREE-SETUP.md)
 
-Put your OBS scenes, sound and output status under your fingers. Choose the backlit broadcast console or colorful glass keys. Broadcast Desk is free with all 57 action types. The optional US$2 pair includes Aurora Live too; both editions share the same functions.
+Put your OBS scenes, sound and output status under your fingers. Choose the backlit broadcast console or colorful glass keys. Broadcast Desk is free with all 57 action types. The optional US$7 pair includes Aurora Live too; both editions share the same functions.
 
-**[Buy the OBS pair for US$2 once](https://github.com/sponsors/srdjankotarlic/sponsorships?tier_id=691790)** · Early access · No subscription
+**[Buy the OBS pair for US$7 once](https://github.com/sponsors/srdjankotarlic/sponsorships?tier_id=692105)** · Early access · No subscription
 
 This purchase includes Broadcast Desk and Aurora Live only. [Porcelain + Meridian for Mac are sold separately for US$3](https://github.com/srdjankotarlic/mac-stream-deck-duo).
 
@@ -33,7 +33,7 @@ Replay and source-specific actions require the corresponding OBS features and so
 
 **Settings panels:** the settings panels use the standard Stream Deck look. Action IDs and saved settings stay the same; the keys retain each edition's visual style.
 
-## Get both visual styles for US$2 once
+## Get both visual styles for US$7 once
 
 - Broadcast Desk **1.1.2**, also available free above.
 - Aurora Live **1.1.1** customer ZIP.
@@ -48,7 +48,7 @@ Automated simulated OBS/Stream Deck tests passed 142/142 per edition. Physical-d
 
 ## Buy and download
 
-**[Get Broadcast Desk + Aurora Live for US$2 once](https://github.com/sponsors/srdjankotarlic/sponsorships?tier_id=691790)**
+**[Get Broadcast Desk + Aurora Live for US$7 once](https://github.com/sponsors/srdjankotarlic/sponsorships?tier_id=692105)**
 
 1. Pay using a **personal GitHub account**.
 2. For the optional paid pair, after payment verification, the seller **manually sends a read-only invitation** to the OBS-only download repository. Delivery can take time.
